@@ -29,3 +29,5 @@ Here is a collection of some critical readings from the past year or so.
 - Why we fear AI: On the interpretation of nightmares, by Hagen Blix and Ingeborg Glimmer [[Link]](https://www.commonnotions.org/buy/why-we-fear-ai)
 - Adversarial Design, by Carl DiSalvo [[Link]](https://mitpress.mit.edu/9780262528221/adversarial-design/)
 - Design as Democratic Inquiry, by Carl DiSalvo [[Link]](https://direct.mit.edu/books/oa-monograph/5261/Design-as-Democratic-InquiryPutting-Experimental)
+- Designing Publics, by Christopher Le Dantec [[Link]](https://mitpress.mit.edu/9780262337106/designing-publics/)
+- Against Purity: Living Ethically in Compromised Times, by Alexis Shotwell [[Link]](https://www.upress.umn.edu/9780816698646/against-purity/)
